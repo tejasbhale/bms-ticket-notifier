@@ -47,6 +47,14 @@
       "cat": "LOUNGERS",
       "price": "295.00",
       "status": "3"
+    },
+    "PRHN|259422|20261220|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:20 PM",
+      "date": "20261220",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "2"
     }
   },
   "dates": {
@@ -55,7 +63,8 @@
     "20261218": "AVAILABLE",
     "20261219": "AVAILABLE",
     "20261220": "BOOKABLE",
-    "20261221": "NOT_OPEN",
-    "20261222": "NOT_OPEN"
+    "20261221": "AVAILABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "AVAILABLE"
   }
 }
